@@ -42,7 +42,7 @@ export function Setup({
       <header className="relative px-2 py-10 text-center sm:py-14">
         <Ornaments />
         <p className="relative animate-rise text-sm font-bold uppercase tracking-[0.35em] text-amber-200 sm:text-base">
-          ✦ Новогодняя игра ✦
+          ✦ Новогодняя игра Саши Смирнова ✦
         </p>
         <div className="relative mt-2 animate-pop">
           <h1 className="animate-shine bg-[length:200%_auto] pb-2 font-display text-6xl leading-tight text-festive sm:text-8xl">
@@ -163,27 +163,6 @@ export function Setup({
             Как играть и как считаются баллы?
           </button>
         </div>
-      </section>
-
-      {/* Мини-инструкция */}
-      <section className="mt-8 grid gap-3 sm:grid-cols-3">
-        {[
-          { icon: "🎁", t: "Событие", d: "Появляется новогоднее событие без даты" },
-          { icon: "📍", t: "Место на ленте", d: "Каждый выбирает, где оно по хронологии" },
-          { icon: "🏆", t: "Баллы", d: "+1 за верный ответ или за самый близкий" },
-        ].map((s, i) => (
-          <div
-            key={i}
-            className="animate-rise rounded-2xl border border-white/20 bg-white/10 p-4 text-center backdrop-blur"
-            style={{ animationDelay: `${0.5 + i * 0.12}s` }}
-          >
-            <div className="text-4xl animate-float" style={{ animationDelay: `${i * 0.5}s` }}>
-              {s.icon}
-            </div>
-            <div className="mt-1 font-bold">{s.t}</div>
-            <div className="text-sm text-white/75">{s.d}</div>
-          </div>
-        ))}
       </section>
 
       <footer className="mt-10 text-center text-sm text-white/70">
